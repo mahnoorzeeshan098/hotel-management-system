@@ -1,0 +1,3 @@
+zeeshan 12345678 manager
+zeeshan 12345678 receptionist
+talat 12345678 manager
